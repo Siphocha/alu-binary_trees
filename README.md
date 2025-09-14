@@ -1,0 +1,1 @@
+Wooden trees are the best type. Binary Trees are too LINEAR in their shape HAHAAHAHHA.
